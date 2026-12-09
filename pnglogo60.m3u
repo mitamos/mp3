@@ -1,19 +1,23 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1131" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS1",FAS1-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1132" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS2",FAS2-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1133" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS3",FAS3-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1134" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS4",FAS4-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1135" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS5",FAS5-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1136" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS6",FAS6-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1137" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS7",FAS7-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1138" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS8",FAS8-Tv
-https://tvf90.com/5.php?stream=unimas
-#EXTINF:-1 tvg-chno="1139" tvg-logo="https://i.ytimg.com/vi/Mwop8KrqXvc/hqdefault.jpg" tvg-name="FAS9",FAS9-Tv
-https://tvf90.com/5.php?stream=unimas
+#EXTINF:-1 tvg-chno="1201" tvg-logo="https://creaxion.com.ar/wp-content/uploads/2024/06/08-ESPN.png",ESPN
+https://tvf90.com/canal.php?stream=espn
+#EXTINF:-1 tvg-chno="1202" tvg-logo="https://static.wikia.nocookie.net/espn/images/7/79/ESPN2-Logo-D795.png/revision/latest?cb=20130819193813",ESPN 2
+https://tvf90.com/canal.php?stream=espn2
+#EXTINF:-1 tvg-chno="1203" tvg-logo="https://pbs.twimg.com/media/E0UcMpvXsAQkFjd?format=png",ESPN 3
+https://tvf90.com/canal.php?stream=espn3
+#EXTINF:-1 tvg-chno="1204" tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/61a4c896fc740bb1476f0225_LOGO_ESPN4%5B2%5D.png",ESPN 4
+https://tvf90.com/canal.php?stream=espn4
+#EXTINF:-1 tvg-chno="1205" tvg-logo="https://images.seeklogo.com/logo-png/52/2/espn-5-logo-png_seeklogo-522715.png",ESPN 5
+https://tvf90.com/canal.php?stream=espn5
+#EXTINF:-1 tvg-chno="1206" tvg-logo="https://images.seeklogo.com/logo-png/52/3/espn-6-logo-png_seeklogo-522717.png",ESPN 6
+https://tvf90.com/canal.php?stream=espn6
+#EXTINF:-1 tvg-chno="1207" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWQ1OcAX1GzU7Xu-NdXlCQuMjkTq3vlHxPZpgeRibqZw&s=10",ESPN 7
+https://tvf90.com/canal.php?stream=espn7
+#EXTINF:-1 tvg-chno="1208" tvg-logo="",DSports+
+https://tvf90.com/canal.php?stream=dsportsplus
+#EXTINF:-1 tvg-chno="1209" tvg-logo="",DSports
+https://tvf90.com/canal.php?stream=dsports
+#EXTINF:-1 tvg-chno="1210" tvg-logo="",DSports 2
+https://tvf90.com/canal.php?stream=dsports2
+#EXTINF:-1 tvg-chno="1211" tvg-logo="",ESPN Premium
+https://tvf90.com/canal.php?stream=espnpremium
