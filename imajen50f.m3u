@@ -1,3 +1,2 @@
-#EXTM3U
-#EXTINF:-1 tvg-chno="1125" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3a49e44efce01bea59de8af9e253695f.webp" tvg-name="id478094587",SAS 5
-https://tvf90.com/5.php?stream=sportv3
+#EXTINF:-1 tvg-chno="1205" tvg-logo="https://images.seeklogo.com/logo-png/52/2/espn-5-logo-png_seeklogo-522715.png",ESPN 5
+https://tvf90.com/canal.php?stream=espn5
