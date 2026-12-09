@@ -1,3 +1,2 @@
-#EXTM3U
-#EXTINF:-1 tvg-chno="1124" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a3a1a70a84b2355e19847dee9e5d76f4.webp" tvg-name="ID 459574374",SAS 4
-https://tvf90.com/5.php?stream=premiere1
+#EXTINF:-1 tvg-chno="1204" tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/61a4c896fc740bb1476f0225_LOGO_ESPN4%5B2%5D.png",ESPN 4
+https://tvf90.com/canal.php?stream=espn4
